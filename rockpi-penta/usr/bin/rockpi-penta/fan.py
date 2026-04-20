@@ -59,8 +59,9 @@ class Gpio:
             config={ self.line: setting },
         ) as request:
             while True:
-                request.set_value(self.line, gpiod.line.Value.ACTIVE)
-                time.sleep(self.value[0])
+                if self.value[0]:
+                    request.set_value(self.line, gpiod.line.Value.ACTIVE)
+                    time.sleep(self.value[0])
                 request.set_value(self.line, gpiod.line.Value.INACTIVE)
                 time.sleep(self.value[1])
 
