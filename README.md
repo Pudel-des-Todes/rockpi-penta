@@ -6,6 +6,15 @@ This is a fork of the original PENTA HAT with many improvements including:
 * fixed displaying of extra disks 
 * display sleep mode to mitigate OLED burn-in
 
+## Installation
+
+```bash
+sudo apt install python3-dev
+wget https://github.com/Pudel-des-Todes/rockpi-penta/releases/download/0.3.5/rockpi-penta.deb
+sudo apt install rockpi-penta.deb
+rm rockpi-penta.deb
+```
+
 # ROCK Pi Penta SATA
 
 Top Board control program
